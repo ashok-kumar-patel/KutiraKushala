@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "743373600497",
+    "project_id": "kutirakushala-fc6b5",
+    "storage_bucket": "kutirakushala-fc6b5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:743373600497:android:881534b5cba21e66dc9b50",
+        "android_client_info": {
+          "package_name": "com.example.kutirakushala"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDEgAHkVqt0IPLQdht0057oUILN2pKwhTY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
